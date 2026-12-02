@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vérifier les recettes</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  main { padding-bottom: 40px; }
+  .res { list-style: none; margin: 0; padding: 0; }
+  .res li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .res b { font-family: var(--serif); font-size: 17px; }
+  .res p { margin: 4px 0 0; font-size: 14px; }
+  .res .err { color: var(--err); font-weight: 600; }
+  .res .av { color: var(--warn-ink); }
+  .res .ok { color: var(--ok); font-size: 14px; }
+  .bilan { font-size: 18px; font-weight: 650; margin: 16px 0; }
+  textarea { margin: 8px 0; font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <header class="home-head"><p class="eyebrow">Outil</p><h1>Vérifier les recettes</h1></header>
+  <p class="hint">Contrôle recettes.json : champs obligatoires, unités, rayons, minuteurs et cohérence des calories (4 × protéines + 4 × glucides + 9 × lipides, écart toléré 10 %). Une recette en erreur est ignorée par l'appli, les autres restent utilisables.</p>
+  <div id="out"><p class="hint">Lecture de recettes.json…</p></div>
+  <section class="ajout-etape">
+    <h2>Tester un autre texte</h2>
+    <p class="hint">Colle un fichier recettes.json complet ou une seule recette pour la vérifier avant de la publier.</p>
+    <textarea id="txt" rows="8"></textarea>
+    <button class="btn primary" id="go">Vérifier</button>
+  </section>
+  <p><a class="source" href="./">Retour à l'appli</a></p>
+</main>
+<script src="format.js"></script>
+<script>
+"use strict";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function afficher(texte) {
+  const out = document.getElementById("out");
+  let data;
+  try { data = JSON.parse(texte); }
+  catch (e) {
+    const pos = +((e.message.match(/position (\d+)/) || [])[1]);
+    const ligne = Number.isFinite(pos) ? texte.slice(0, pos).split("\n").length : null;
+    out.innerHTML = `<p class="bilan" style="color:var(--err)">Le JSON est illisible${ligne ? ` vers la ligne ${ligne}` : ""}.</p><p class="hint">${esc(e.message)}. Cherche une virgule en trop ou manquante, ou un guillemet non fermé.</p>`;
+    return;
+  }
+  if (data && !Array.isArray(data.recettes) && data.titre) data = { version: FORMAT_RECETTES.version, recettes: [data] };
+  const v = validerCarnet(data);
+  const nbErr = v.rapport.filter((r) => r.erreurs.length).length;
+  const nbAv = v.rapport.filter((r) => r.avertissements.length).length;
+  out.innerHTML = `<p class="bilan">${v.recettes.length} recette${v.recettes.length > 1 ? "s" : ""} utilisable${v.recettes.length > 1 ? "s" : ""} sur ${v.rapport.length}${nbErr ? ` · <span style="color:var(--err)">${nbErr} en erreur</span>` : ""}${nbAv ? ` · ${nbAv} à revoir` : ""}</p>`
+    + v.globales.map((g) => `<p class="warn">${esc(g)}</p>`).join("")
+    + `<ul class="res">${v.rapport.map((r) => `<li><b>${esc(r.titre || r.id || "Recette n° " + r.position)}</b>
+        ${r.erreurs.map((x) => `<p class="err">${esc(x)}</p>`).join("")}
+        ${r.avertissements.map((x) => `<p class="av">${esc(x)}</p>`).join("")}
+        ${!r.erreurs.length && !r.avertissements.length ? `<p class="ok">Conforme</p>` : ""}</li>`).join("")}</ul>`;
+}
+fetch("recettes.json", { cache: "no-cache" }).then((r) => r.text()).then(afficher)
+  .catch(() => { document.getElementById("out").innerHTML = `<p class="hint">recettes.json introuvable : colle son contenu ci-dessous.</p>`; });
+document.getElementById("go").onclick = () => afficher(document.getElementById("txt").value);
+</script>
+</body>
+</html>

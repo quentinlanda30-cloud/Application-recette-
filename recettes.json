@@ -1,0 +1,1364 @@
+{
+ "version": 1,
+ "recettes": [
+  {
+   "id": "filet-mignon-legumes-rotis",
+   "titre": "Filet mignon, pommes de terre, carottes et oignons rôtis",
+   "categorie": "Plat du week-end",
+   "tags": [
+    "four",
+    "une plaque"
+   ],
+   "portions": 5,
+   "temps": {
+    "preparation": 15,
+    "cuisson": 40
+   },
+   "materiel": "Four, une plaque",
+   "ingredients": [
+    {
+     "nom": "Filet mignon de porc",
+     "quantite": 900,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 1200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 800,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons rouges",
+     "quantite": 300,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 40,
+     "unite": "ml",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ail",
+     "quantite": 4,
+     "unite": "gousse",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Thym, romarin",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Préchauffer le four à 200 °C. Couper les pommes de terre et les carottes en gros morceaux, les oignons en quartiers."
+    },
+    {
+     "texte": "Tout mettre sur la plaque avec l'huile, l'ail et le thym. Enfourner.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Ajouter les filets mignons au milieu, remuer les légumes et poursuivre la cuisson. La viande doit être à peine rosée au centre pour les adultes, bien cuite pour l'enfant.",
+     "minuteur": 1320
+    },
+    {
+     "texte": "Prélever la part de l'enfant avant de saler. Saler et poivrer le reste."
+    }
+   ],
+   "conseils": [
+    "Fait deux repas : le samedi midi et le dimanche midi."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 554,
+    "proteines": 45,
+    "glucides": 58,
+    "lipides": 15
+   }
+  },
+  {
+   "id": "curry-poulet-butternut",
+   "titre": "Curry doux de poulet, pois chiches, butternut et épinards, riz",
+   "categorie": "Cocotte",
+   "tags": [
+    "cocotte",
+    "Cookeo",
+    "congélation"
+   ],
+   "portions": 8,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 25
+   },
+   "materiel": "Cocotte ou Cookeo",
+   "ingredients": [
+    {
+     "nom": "Filet de poulet",
+     "quantite": 1200,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Pois chiches",
+     "quantite": 2,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Butternut",
+     "quantite": 1500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Épinards surgelés",
+     "quantite": 600,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Lait de coco léger",
+     "quantite": 40,
+     "unite": "cl",
+     "rayon": "Épicerie"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Riz basmati",
+     "quantite": 550,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ail",
+     "quantite": 2,
+     "unite": "gousse",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Curry doux, cumin, gingembre moulu",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire revenir les oignons et l'ail dans l'huile, ajouter le poulet en dés et 2 c. à café de curry doux.",
+     "minuteur": 300
+    },
+    {
+     "texte": "Ajouter la butternut en cubes, les tomates, le lait de coco et un demi-verre d'eau. Laisser mijoter.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Ajouter les pois chiches et les épinards, poursuivre la cuisson.",
+     "minuteur": 300
+    },
+    {
+     "texte": "Pendant ce temps, cuire le riz (casserole ou Cookeo).",
+     "minuteur": 660
+    },
+    {
+     "texte": "Prélever la part de l'enfant, puis saler."
+    }
+   ],
+   "conseils": [
+    "Se congèle très bien, riz à part."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 657,
+    "proteines": 50,
+    "glucides": 85,
+    "lipides": 11
+   }
+  },
+  {
+   "id": "bolognaise-boeuf-lentilles",
+   "titre": "Bolognaise bœuf et lentilles aux légumes cachés, pâtes",
+   "categorie": "Cocotte",
+   "tags": [
+    "cocotte",
+    "congélation",
+    "italien"
+   ],
+   "portions": 7,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 30
+   },
+   "materiel": "Cocotte",
+   "ingredients": [
+    {
+     "nom": "Bœuf haché 5 %",
+     "quantite": 700,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Lentilles corail",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Céleri branche",
+     "quantite": 2,
+     "unite": "piece",
+     "rayon": "Fruits et légumes",
+     "note": "branches"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 3,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Pâtes",
+     "quantite": 550,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ail",
+     "quantite": 2,
+     "unite": "gousse",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Herbes de Provence, laurier",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Râper finement les carottes et le céleri, émincer les oignons."
+    },
+    {
+     "texte": "Faire revenir les oignons et le bœuf dans l'huile, ajouter les légumes râpés.",
+     "minuteur": 300
+    },
+    {
+     "texte": "Ajouter les tomates, les lentilles corail rincées, les herbes et 30 cl d'eau. Laisser mijoter en remuant.",
+     "minuteur": 1800
+    },
+    {
+     "texte": "Cuire les pâtes au moment du repas.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Prélever la part de l'enfant, puis saler."
+    }
+   ],
+   "conseils": [
+    "Congeler la sauce seule, sans les pâtes."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 604,
+    "proteines": 41,
+    "glucides": 84,
+    "lipides": 10
+   }
+  },
+  {
+   "id": "frittata-poireaux-jambon",
+   "titre": "Frittata poireaux, pommes de terre et jambon",
+   "categorie": "Soir express",
+   "tags": [
+    "air fryer",
+    "four",
+    "œufs"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 15,
+    "cuisson": 20
+   },
+   "materiel": "Four ou air fryer",
+   "ingredients": [
+    {
+     "nom": "Œufs",
+     "quantite": 10,
+     "unite": "piece",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Poireaux",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Jambon blanc",
+     "quantite": 4,
+     "unite": "tranche",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 1,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Couper les pommes de terre en petits dés, émincer les poireaux. Les faire revenir à la poêle avec l'huile.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Battre les œufs, ajouter le jambon en dés et les légumes."
+    },
+    {
+     "texte": "Cuire à 180 °C (four ou air fryer). L'œuf doit être entièrement pris, sans partie baveuse, pour l'enfant.",
+     "minuteur": 1200
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 594,
+    "proteines": 46,
+    "glucides": 37,
+    "lipides": 28
+   }
+  },
+  {
+   "id": "limande-puree-potimarron",
+   "titre": "Limande panée, purée potimarron-pomme de terre, haricots verts",
+   "categorie": "Soir express",
+   "tags": [
+    "air fryer",
+    "poisson"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 5,
+    "cuisson": 20
+   },
+   "materiel": "Air fryer et casserole",
+   "ingredients": [
+    {
+     "nom": "Filets de limande panés",
+     "quantite": 450,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Potimarron",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Haricots verts surgelés",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Beurre",
+     "quantite": 10,
+     "unite": "g",
+     "rayon": "Frais"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Cuire le potimarron (avec la peau) et les pommes de terre en morceaux, à l'eau ou à la vapeur.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Écraser avec le beurre."
+    },
+    {
+     "texte": "Cuire les haricots verts.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Cuire les filets panés à l'air fryer à 200 °C.",
+     "minuteur": 660
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 667,
+    "proteines": 31,
+    "glucides": 78,
+    "lipides": 22
+   }
+  },
+  {
+   "id": "poulet-roti-legumes",
+   "titre": "Poulet rôti, panais, carottes et pommes de terre",
+   "categorie": "Plat du week-end",
+   "tags": [
+    "four",
+    "une plaque"
+   ],
+   "portions": 5,
+   "temps": {
+    "preparation": 15,
+    "cuisson": 75
+   },
+   "materiel": "Four, une plaque",
+   "ingredients": [
+    {
+     "nom": "Poulet entier fermier (1,6 kg environ)",
+     "quantite": 1,
+     "unite": "piece",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 1000,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Panais",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 600,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 30,
+     "unite": "ml",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Citron",
+     "quantite": 1,
+     "unite": "piece",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Ail, thym",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Préchauffer le four à 200 °C. Mettre le citron coupé et l'ail dans le poulet, l'huiler."
+    },
+    {
+     "texte": "Disposer autour les légumes en gros morceaux avec l'huile et le thym."
+    },
+    {
+     "texte": "Enfourner. Arroser à mi-cuisson. Le jus doit être clair à la cuisse.",
+     "minuteur": 4500
+    },
+    {
+     "texte": "Retirer la peau dans l'assiette de Quentin : c'est elle qui fait grimper les calories."
+    }
+   ],
+   "conseils": [
+    "Calories calculées sans la peau."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 549,
+    "proteines": 45,
+    "glucides": 59,
+    "lipides": 14
+   }
+  },
+  {
+   "id": "boeuf-carottes",
+   "titre": "Bœuf carottes et pommes de terre",
+   "categorie": "Cocotte",
+   "tags": [
+    "Cookeo",
+    "cocotte",
+    "mijoté",
+    "congélation"
+   ],
+   "portions": 8,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 35
+   },
+   "materiel": "Cookeo (ou cocotte, 2 h 30)",
+   "ingredients": [
+    {
+     "nom": "Bœuf à braiser (paleron)",
+     "quantite": 1400,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 1500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 300,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 1600,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Farine",
+     "quantite": 20,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ail",
+     "quantite": 2,
+     "unite": "gousse",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Bouquet garni, cube de bouillon pauvre en sel",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Dorer le bœuf en cubes dans l'huile (mode dorer), ajouter les oignons, saupoudrer de farine.",
+     "minuteur": 480
+    },
+    {
+     "texte": "Ajouter les carottes en rondelles, les tomates, le bouquet garni, le bouillon et 50 cl d'eau."
+    },
+    {
+     "texte": "Cuire sous pression.",
+     "minuteur": 1500
+    },
+    {
+     "texte": "Ajouter les pommes de terre en gros morceaux et poursuivre sous pression.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Prélever la part de l'enfant avant d'ajouter le sel."
+    }
+   ],
+   "conseils": [
+    "Les pommes de terre se congèlent moyennement : les congeler à part ou les remplacer par des pâtes."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 531,
+    "proteines": 44,
+    "glucides": 55,
+    "lipides": 14
+   }
+  },
+  {
+   "id": "tajine-dinde-abricots",
+   "titre": "Tajine de dinde, carottes, pois chiches et abricots, semoule",
+   "categorie": "Cocotte",
+   "tags": [
+    "cocotte",
+    "oriental",
+    "congélation"
+   ],
+   "portions": 7,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 30
+   },
+   "materiel": "Cocotte",
+   "ingredients": [
+    {
+     "nom": "Dinde (escalope ou sauté)",
+     "quantite": 1000,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 800,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 300,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Pois chiches",
+     "quantite": 2,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Abricots secs",
+     "quantite": 100,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Semoule",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ras el hanout doux, cannelle, cumin",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Coriandre fraîche (facultatif)",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Fruits et légumes"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire revenir les oignons et la dinde en morceaux dans l'huile avec 2 c. à café de ras el hanout et une pincée de cannelle.",
+     "minuteur": 360
+    },
+    {
+     "texte": "Ajouter les carottes en rondelles, les tomates, les abricots en petits morceaux et 30 cl d'eau. Laisser mijoter.",
+     "minuteur": 1500
+    },
+    {
+     "texte": "Ajouter les pois chiches et poursuivre.",
+     "minuteur": 300
+    },
+    {
+     "texte": "Préparer la semoule au moment du repas. Pour l'enfant : écraser les pois chiches, couper les abricots très finement.",
+     "minuteur": 300
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 626,
+    "proteines": 49,
+    "glucides": 85,
+    "lipides": 8
+   }
+  },
+  {
+   "id": "galettes-sarrasin-poireaux",
+   "titre": "Galettes de sarrasin jambon, œuf et fondue de poireaux",
+   "categorie": "Soir express",
+   "tags": [
+    "poêle",
+    "œufs"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 5,
+    "cuisson": 15
+   },
+   "materiel": "Poêle",
+   "ingredients": [
+    {
+     "nom": "Galettes de sarrasin",
+     "quantite": 6,
+     "unite": "piece",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Œufs",
+     "quantite": 3,
+     "unite": "piece",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Jambon blanc",
+     "quantite": 5,
+     "unite": "tranche",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Poireaux",
+     "quantite": 300,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 1,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Salade verte",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Fruits et légumes"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire fondre les poireaux émincés à la poêle avec un peu d'huile.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Réchauffer une galette, garnir de poireaux et de jambon, casser un œuf au centre et couvrir.",
+     "minuteur": 240
+    },
+    {
+     "texte": "Pour l'enfant : œuf entièrement cuit (jaune dur), galette coupée en petits morceaux."
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 429,
+    "proteines": 33,
+    "glucides": 39,
+    "lipides": 15
+   }
+  },
+  {
+   "id": "limande-ecrase-brocoli",
+   "titre": "Limande panée, écrasé pommes de terre-brocoli, haricots verts",
+   "categorie": "Soir express",
+   "tags": [
+    "air fryer",
+    "poisson"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 5,
+    "cuisson": 20
+   },
+   "materiel": "Air fryer et casserole",
+   "ingredients": [
+    {
+     "nom": "Filets de limande panés",
+     "quantite": 450,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Brocoli",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Haricots verts surgelés",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 1,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Cuire les pommes de terre et le brocoli à la vapeur.",
+     "minuteur": 1080
+    },
+    {
+     "texte": "Écraser avec l'huile d'olive."
+    },
+    {
+     "texte": "Cuire les haricots verts.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Cuire les filets panés à l'air fryer à 200 °C.",
+     "minuteur": 660
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 661,
+    "proteines": 34,
+    "glucides": 72,
+    "lipides": 23
+   }
+  },
+  {
+   "id": "blanquette-veau-legere",
+   "titre": "Blanquette de veau légère, carottes et poireaux, riz",
+   "categorie": "Plat du week-end",
+   "tags": [
+    "Cookeo",
+    "mijoté"
+   ],
+   "portions": 5,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 30
+   },
+   "materiel": "Cookeo (ou cocotte, 1 h 30)",
+   "ingredients": [
+    {
+     "nom": "Épaule de veau en morceaux",
+     "quantite": 900,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 600,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Poireaux",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 100,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Crème légère 15 %",
+     "quantite": 100,
+     "unite": "g",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Farine",
+     "quantite": 20,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Riz basmati",
+     "quantite": 350,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Citron",
+     "quantite": 1,
+     "unite": "piece",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Cube de bouillon pauvre en sel, bouquet garni",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Mettre le veau, les carottes en rondelles, les poireaux, l'oignon, le bouquet garni et le bouillon dans le Cookeo. Couvrir d'eau et cuire sous pression.",
+     "minuteur": 1800
+    },
+    {
+     "texte": "Retirer la viande et les légumes. Épaissir le bouillon avec la farine délayée, puis ajouter la crème et un filet de citron.",
+     "minuteur": 300
+    },
+    {
+     "texte": "Remettre la viande et les légumes. Cuire le riz à part.",
+     "minuteur": 660
+    }
+   ],
+   "conseils": [
+    "Fait deux repas : le samedi midi et le dimanche midi."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 604,
+    "proteines": 45,
+    "glucides": 73,
+    "lipides": 14
+   }
+  },
+  {
+   "id": "chili-doux-boeuf-butternut",
+   "titre": "Chili doux bœuf, haricots rouges, butternut et maïs, riz",
+   "categorie": "Cocotte",
+   "tags": [
+    "cocotte",
+    "Cookeo",
+    "mexicain",
+    "congélation"
+   ],
+   "portions": 8,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 30
+   },
+   "materiel": "Cocotte ou Cookeo",
+   "ingredients": [
+    {
+     "nom": "Bœuf haché 5 %",
+     "quantite": 1000,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Haricots rouges",
+     "quantite": 2,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Butternut",
+     "quantite": 1200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 300,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 3,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Maïs",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Riz basmati",
+     "quantite": 550,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ail",
+     "quantite": 2,
+     "unite": "gousse",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Cumin, paprika doux",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire revenir les oignons, l'ail et le bœuf dans l'huile avec 2 c. à café de cumin et de paprika doux.",
+     "minuteur": 360
+    },
+    {
+     "texte": "Ajouter la butternut en petits cubes et les tomates. Laisser mijoter.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Ajouter les haricots rouges et le maïs, poursuivre la cuisson. Cuire le riz à part.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Pour l'enfant : écraser les haricots et le maïs. Pour les adultes, piment dans l'assiette si on veut."
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 629,
+    "proteines": 41,
+    "glucides": 90,
+    "lipides": 11
+   }
+  },
+  {
+   "id": "couscous-express-poulet",
+   "titre": "Couscous express poulet, carottes, navets et pois chiches",
+   "categorie": "Cocotte",
+   "tags": [
+    "cocotte",
+    "Cookeo",
+    "oriental",
+    "congélation"
+   ],
+   "portions": 7,
+   "temps": {
+    "preparation": 20,
+    "cuisson": 25
+   },
+   "materiel": "Cocotte ou Cookeo",
+   "ingredients": [
+    {
+     "nom": "Filet de poulet",
+     "quantite": 1000,
+     "unite": "g",
+     "rayon": "Boucherie"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 700,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Navets",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Pois chiches",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 1,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 2,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Semoule",
+     "quantite": 500,
+     "unite": "g",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Ras el hanout doux",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Coriandre ou persil",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Fruits et légumes"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire revenir les oignons et le poulet en morceaux dans l'huile avec 2 c. à café de ras el hanout.",
+     "minuteur": 360
+    },
+    {
+     "texte": "Ajouter les carottes et les navets en gros tronçons, les tomates et 60 cl d'eau.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Ajouter les pois chiches et poursuivre. Préparer la semoule au moment du repas.",
+     "minuteur": 300
+    }
+   ],
+   "conseils": [
+    "Congeler le bouillon et la viande, sans la semoule."
+   ],
+   "source": null,
+   "nutrition": {
+    "kcal": 557,
+    "proteines": 47,
+    "glucides": 72,
+    "lipides": 7
+   }
+  },
+  {
+   "id": "oeufs-sauce-tomate-epinards",
+   "titre": "Œufs cuits dans une sauce tomate-épinards, pain complet",
+   "categorie": "Soir express",
+   "tags": [
+    "poêle",
+    "œufs",
+    "végétarien"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 5,
+    "cuisson": 20
+   },
+   "materiel": "Grande poêle avec couvercle",
+   "ingredients": [
+    {
+     "nom": "Œufs",
+     "quantite": 8,
+     "unite": "piece",
+     "rayon": "Frais"
+    },
+    {
+     "nom": "Tomates concassées",
+     "quantite": 2,
+     "unite": "boite",
+     "rayon": "Épicerie",
+     "note": "400 g"
+    },
+    {
+     "nom": "Épinards surgelés",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": 100,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": 1,
+     "unite": "cas",
+     "rayon": "Placard et épices"
+    },
+    {
+     "nom": "Pain complet",
+     "quantite": 200,
+     "unite": "g",
+     "rayon": "Boulangerie"
+    },
+    {
+     "nom": "Cumin, paprika doux",
+     "quantite": null,
+     "unite": null,
+     "rayon": "Placard et épices"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Faire revenir l'oignon dans l'huile, ajouter les tomates, les épinards et les épices. Laisser mijoter.",
+     "minuteur": 600
+    },
+    {
+     "texte": "Creuser des petits puits, y casser les œufs, couvrir. Les jaunes doivent être bien pris pour l'enfant.",
+     "minuteur": 540
+    },
+    {
+     "texte": "Servir avec le pain."
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 614,
+    "proteines": 38,
+    "glucides": 55,
+    "lipides": 24
+   }
+  },
+  {
+   "id": "limande-puree-carottes-panais",
+   "titre": "Limande panée, purée carottes-panais, brocoli",
+   "categorie": "Soir express",
+   "tags": [
+    "air fryer",
+    "poisson"
+   ],
+   "portions": 2.5,
+   "temps": {
+    "preparation": 5,
+    "cuisson": 20
+   },
+   "materiel": "Air fryer et casserole",
+   "ingredients": [
+    {
+     "nom": "Filets de limande panés",
+     "quantite": 450,
+     "unite": "g",
+     "rayon": "Surgelés"
+    },
+    {
+     "nom": "Carottes",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Panais",
+     "quantite": 250,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Brocoli",
+     "quantite": 400,
+     "unite": "g",
+     "rayon": "Fruits et légumes"
+    },
+    {
+     "nom": "Beurre",
+     "quantite": 10,
+     "unite": "g",
+     "rayon": "Frais"
+    }
+   ],
+   "etapes": [
+    {
+     "texte": "Cuire les carottes et les panais en rondelles.",
+     "minuteur": 1200
+    },
+    {
+     "texte": "Écraser avec le beurre."
+    },
+    {
+     "texte": "Cuire le brocoli à la vapeur.",
+     "minuteur": 480
+    },
+    {
+     "texte": "Cuire les filets panés à l'air fryer à 200 °C.",
+     "minuteur": 660
+    }
+   ],
+   "conseils": [],
+   "source": null,
+   "nutrition": {
+    "kcal": 569,
+    "proteines": 29,
+    "glucides": 57,
+    "lipides": 23
+   }
+  }
+ ]
+}
